@@ -118,6 +118,46 @@ async function runViewport(browser, base, name, viewport) {
     }
   };
 
+
+  const assertAedNote = async (label, opts = {}) => {
+    if (opts.scroll) {
+      await page.$eval("#aed-note", (el) => el.scrollIntoView({ block: "nearest", inline: "nearest" }));
+      await pause(40);
+    }
+    const note = await page.$eval("#aed-note", (el) => {
+      const r = el.getBoundingClientRect();
+      let ancestorClip = false;
+      let node = el.parentElement;
+      while (node && node !== document.documentElement) {
+        const s = getComputedStyle(node);
+        const nr = node.getBoundingClientRect();
+        const clips = /(hidden|auto|scroll|clip)/.test(s.overflowY);
+        if (clips && (r.bottom > nr.bottom + 1 || r.top < nr.top - 1)) ancestorClip = true;
+        node = node.parentElement;
+      }
+      return {
+        text: (el.textContent || "").trim(),
+        scrollHeight: el.scrollHeight,
+        clientHeight: el.clientHeight,
+        height: r.height,
+        top: r.top,
+        bottom: r.bottom,
+        vh: window.innerHeight,
+        inViewport: r.top >= 0 && r.bottom <= window.innerHeight + 1 && r.height > 8,
+        ancestorClip,
+      };
+    });
+    check(note.text.length > 10, `${label}: AED instruction text is present`);
+    check(
+      note.scrollHeight <= note.clientHeight + 1,
+      `${label}: AED instruction box is not clipped (scrollHeight <= clientHeight)`,
+    );
+    check(!note.ancestorClip && note.height > 8, `${label}: AED instruction is not clipped by a parent`);
+    if (opts.requireInViewport) {
+      check(note.inViewport, `${label}: AED instruction sits fully in the viewport`);
+    }
+  };
+
   await page.goto(`${base}/`, { waitUntil: "networkidle0", timeout: 30000 });
   await page.waitForSelector("#home-bpm");
   const title = await page.title();
@@ -168,10 +208,20 @@ async function runViewport(browser, base, name, viewport) {
   await clickReady("#coach-actions .btn");
   await clickNext();
   await page.waitForSelector("#aed-panel:not(.hidden)");
+  await page.waitForFunction("document.querySelector('#aed-note')?.textContent?.trim().length > 10");
+  await assertAedNote("pads-step", { scroll: name !== "desktop", requireInViewport: name === "desktop" });
   await clickReady("#pad-right");
   await clickReady("#pad-left");
   const padsOn = await page.$$eval(".pad-zone.is-on", (els) => els.length);
   check(padsOn === 2, "both AED pads can be placed");
+  await assertAedNote("pads-placed", { scroll: name !== "desktop", requireInViewport: name === "desktop" });
+  if (name === "desktop") {
+    await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 1 });
+    await pause(80);
+    await assertAedNote("desktop-720", { scroll: false, requireInViewport: true });
+    await page.setViewport(viewport);
+    await pause(40);
+  }
   await clickReady("#coach-next");
   await page.waitForFunction("document.querySelector('#coach-title')?.textContent.includes('Stand clear')");
   await clickReady("#coach-actions .btn");

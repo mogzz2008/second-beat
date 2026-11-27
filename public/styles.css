@@ -72,7 +72,12 @@ body {
     radial-gradient(1200px 700px at 50% -10%, rgba(255, 61, 90, 0.16), transparent 55%),
     var(--bg);
   min-height: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+  font-synthesis: none;
+  text-shadow: none;
 }
 
 button, input, select { font: inherit; color: inherit; }
@@ -97,7 +102,7 @@ a:hover { color: var(--paper); }
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  opacity: 0.9;
+  opacity: 0.48;
 }
 #pulse-canvas { width: 100%; height: 100%; display: block; }
 
@@ -165,12 +170,12 @@ a:hover { color: var(--paper); }
 
 main { width: min(1120px, calc(100% - 2rem)); margin: 0 auto 4rem; }
 
-.view { display: none; animation: rise 480ms ease both; }
-.view.is-on { display: block; }
+.view { display: none; }
+.view.is-on { display: block; animation: rise 480ms ease; }
 
 @keyframes rise {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .kicker {
@@ -188,11 +193,51 @@ h1 em { font-style: italic; color: var(--pulse-soft); }
 h2 { font-size: clamp(2rem, 5vw, 3.4rem); }
 h3 { font-size: 1.8rem; }
 
-.lede, .detail { max-width: 42rem; color: var(--ink-dim); font-size: 1.05rem; }
+.lede, .detail {
+  max-width: 42rem;
+  color: var(--ink-dim);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  filter: none;
+  position: relative;
+  z-index: 1;
+  padding: 0.2rem 2.4rem 0.3rem 0;
+  margin: 0 0 0.85rem;
+  background: linear-gradient(
+    90deg,
+    rgba(11, 7, 9, 0.88) 0%,
+    rgba(11, 7, 9, 0.62) 62%,
+    rgba(11, 7, 9, 0) 100%
+  );
+  border-radius: 0;
+}
 .tiny {
   font-size: 0.82rem;
   color: var(--ink-mute);
   max-width: 40rem;
+  line-height: 1.55;
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  filter: none;
+  position: relative;
+  z-index: 1;
+}
+.view > .tiny,
+.hero-copy .tiny {
+  padding: 0.15rem 2.2rem 0.25rem 0;
+  background: linear-gradient(
+    90deg,
+    rgba(11, 7, 9, 0.88) 0%,
+    rgba(11, 7, 9, 0.55) 62%,
+    rgba(11, 7, 9, 0) 100%
+  );
+}
+.panel .lede, .panel .detail, .panel .tiny {
+  background: none;
+  padding-left: 0;
+  padding-right: 0;
 }
 
 .stage {
@@ -299,7 +344,7 @@ h3 { font-size: 1.8rem; }
 }
 .scene-card {
   text-align: left;
-  background: linear-gradient(180deg, rgba(255, 246, 234, 0.07), rgba(255, 246, 234, 0.03));
+  background: linear-gradient(180deg, rgba(28, 16, 20, 0.96), rgba(14, 8, 11, 0.98));
   border: 1px solid var(--line);
   border-radius: 1.4rem;
   padding: 1.2rem 1.2rem 1.3rem;
@@ -324,7 +369,7 @@ h3 { font-size: 1.8rem; }
   margin-top: 1rem;
 }
 .panel {
-  background: rgba(11, 7, 9, 0.62);
+  background: rgba(11, 7, 9, 0.96);
   border: 1px solid var(--line);
   border-radius: 1.5rem;
   padding: 1.25rem;
@@ -355,14 +400,35 @@ h3 { font-size: 1.8rem; }
   margin: 0 0 0.65rem;
 }
 
+#aed-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: visible;
+  padding-bottom: 1rem;
+}
 .aed-board {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1.05;
+  max-height: min(18rem, calc(100dvh - var(--header-h) - 24rem));
+  flex: 0 1 auto;
+  margin: 0 auto;
   border-radius: 1.2rem;
   background: radial-gradient(circle at 50% 30%, #3a1c24, #14090d 68%);
   border: 1px solid var(--line);
   overflow: hidden;
+}
+#aed-note {
+  flex: 0 0 auto;
+  display: block;
+  max-width: none;
+  margin: 0.65rem 0 0;
+  padding: 0.55rem 0.15rem 0.45rem;
+  line-height: 1.6;
+  overflow: visible;
+  color: var(--ink-dim);
+  background: none;
 }
 .aed-board svg { width: 100%; height: 100%; display: block; }
 .pad-zone {
@@ -491,7 +557,16 @@ h3 { font-size: 1.8rem; }
 }
 .map-frame, #map-canvas { min-height: 22rem; height: calc(100dvh - 20rem); }
 
-.aed-board { aspect-ratio: 1 / 1.05; max-height: 26rem; margin: 0 auto; }
+.aed-board { max-height: min(18rem, calc(100dvh - var(--header-h) - 24rem)); }
+@media (max-height: 820px) {
+  .aed-board { max-height: min(15.25rem, calc(100dvh - var(--header-h) - 22.5rem)); }
+  #aed-note { margin-top: 0.55rem; padding: 0.5rem 0.1rem 0.4rem; }
+  .view-coach .panel { padding-bottom: 1.05rem; }
+}
+@media (max-width: 860px) {
+  .aed-board { max-height: min(18rem, 58vw); }
+  #aed-note { padding: 0.7rem 0.1rem 0.55rem; }
+}
 
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; min-height: 0; gap: 0.6rem; }
