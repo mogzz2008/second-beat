@@ -135,6 +135,10 @@ async function runViewport(browser, base, name, viewport) {
         if (clips && (r.bottom > nr.bottom + 1 || r.top < nr.top - 1)) ancestorClip = true;
         node = node.parentElement;
       }
+      const cs = getComputedStyle(el);
+      const parent = el.parentElement ? el.parentElement.getBoundingClientRect() : r;
+      const fontSize = parseFloat(cs.fontSize) || 16;
+      const lineHeightPx = cs.lineHeight === "normal" ? fontSize * 1.2 : parseFloat(cs.lineHeight);
       return {
         text: (el.textContent || "").trim(),
         scrollHeight: el.scrollHeight,
@@ -145,6 +149,9 @@ async function runViewport(browser, base, name, viewport) {
         vh: window.innerHeight,
         inViewport: r.top >= 0 && r.bottom <= window.innerHeight + 1 && r.height > 8,
         ancestorClip,
+        lineHeightRatio: lineHeightPx / fontSize,
+        paddingBottom: parseFloat(cs.paddingBottom) || 0,
+        parentBottom: parent.bottom,
       };
     });
     check(note.text.length > 10, `${label}: AED instruction text is present`);
@@ -153,8 +160,17 @@ async function runViewport(browser, base, name, viewport) {
       `${label}: AED instruction box is not clipped (scrollHeight <= clientHeight)`,
     );
     check(!note.ancestorClip && note.height > 8, `${label}: AED instruction is not clipped by a parent`);
+    check(note.lineHeightRatio >= 1.45, `${label}: AED instruction line-height is at least 1.45`);
+    check(note.paddingBottom >= 12, `${label}: AED instruction padding-bottom is at least 12px`);
+    check(note.bottom <= note.parentBottom - 8, `${label}: AED instruction sits inside its parent card`);
     if (opts.requireInViewport) {
       check(note.inViewport, `${label}: AED instruction sits fully in the viewport`);
+    }
+    if (typeof opts.maxBottom === "number") {
+      check(
+        note.bottom <= opts.maxBottom,
+        `${label}: AED instruction bottom is at least 24px above the viewport (${note.bottom.toFixed(1)} <= ${opts.maxBottom})`,
+      );
     }
   };
 
@@ -218,7 +234,7 @@ async function runViewport(browser, base, name, viewport) {
   if (name === "desktop") {
     await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 1 });
     await pause(80);
-    await assertAedNote("desktop-720", { scroll: false, requireInViewport: true });
+    await assertAedNote("desktop-720", { scroll: false, requireInViewport: true, maxBottom: 696 });
     await page.setViewport(viewport);
     await pause(40);
   }
