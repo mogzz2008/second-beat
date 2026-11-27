@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Second Beat">
+  <rect width="64" height="64" rx="16" fill="#14090d"/>
+  <path d="M6 34h12l4-10 7 26 6-16 3 8h20" fill="none" stroke="#ff3d5a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="20" r="5" fill="#f4c56d"/>
+</svg>

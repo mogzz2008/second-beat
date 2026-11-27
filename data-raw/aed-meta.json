@@ -1,0 +1,1677 @@
+{
+  "id" : "2er2-jqsx",
+  "name" : "New York City Automated External Defibrillator (AED) Inventory",
+  "assetType" : "dataset",
+  "attribution" : "Department of Health and Mental Hygiene (DOHMH)",
+  "averageRating" : 0,
+  "category" : "Health",
+  "createdAt" : 1723749301,
+  "description" : "NYC REMSCO maintains a registry of AED locations required in NYC by New York State Public Health Law (namely, PAD: https://newyork.public.law/laws/n.y._public_health_law_section_3000-b). This dataset is also supplemented by AED locations throughout the NYC public school system, as documented by the NYC Department of Education (DOE).</p>\r\n\r\nThe data are collected as part of New York State mandated responsibilities for NYC REMSCO. The NYC Health Department publishes these data under local law 91 of 2023: https://intro.nyc/local-laws/2023-91",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 7950,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41799381,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1765484332,
+  "publicationGroup" : 19629108,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1784124344,
+  "rowsUpdatedBy" : "d5dp-fses",
+  "tableId" : 20199506,
+  "totalTimesRated" : 0,
+  "viewCount" : 2608,
+  "viewLastModified" : 1784124342,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1725569197,
+    "reviewedAutomatically" : false,
+    "state" : "approved",
+    "submissionId" : 7248737,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1725569056,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "reviewer" : {
+      "id" : "5fuc-pqz2",
+      "displayName" : "NYC OpenData"
+    },
+    "submissionDetails" : {
+      "permissionType" : "read"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1725569197,
+      "failureCount" : 0,
+      "startedAt" : 1725569197,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "5fuc-pqz2",
+      "displayName" : "NYC OpenData"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 622721492,
+    "name" : "Entity_Name",
+    "dataTypeName" : "text",
+    "description" : "Name of the entity registering the AED",
+    "fieldName" : "entity_name",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154545209,
+    "cachedContents" : {
+      "non_null" : "7437",
+      "largest" : "Zweig-DiMenna Associates, LLC",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Department of Citywide Administrative Services",
+        "count" : "122"
+      }, {
+        "item" : "Walt Disney/ABC, Inc.",
+        "count" : "77"
+      }, {
+        "item" : "Equinox",
+        "count" : "65"
+      }, {
+        "item" : "The Museum of Modern Art",
+        "count" : "55"
+      }, {
+        "item" : "Morgan Stanley - 1585 Broadway",
+        "count" : "43"
+      }, {
+        "item" : "Fordham University Bronx Location",
+        "count" : "42"
+      }, {
+        "item" : "The Blackstone Group",
+        "count" : "40"
+      }, {
+        "item" : "Jacob K. Javits Convention Center",
+        "count" : "32"
+      }, {
+        "item" : "Marymount School",
+        "count" : "24"
+      }, {
+        "item" : "Morgan Stanley - 1 NY Plaza",
+        "count" : "24"
+      }, {
+        "item" : "Morgan Stanley - 750 7th Avenue",
+        "count" : "23"
+      }, {
+        "item" : "Hearst Corporation",
+        "count" : "22"
+      }, {
+        "item" : "Jack and Pearl Resnick Campus",
+        "count" : "22"
+      }, {
+        "item" : "Time Warner Cable",
+        "count" : "21"
+      }, {
+        "item" : "Evercore Partners",
+        "count" : "20"
+      }, {
+        "item" : "Mutual Redevelopment Houses, Inc",
+        "count" : "19"
+      }, {
+        "item" : "The Metropolitan Museum of Art",
+        "count" : "18"
+      }, {
+        "item" : "Jack Resnick & Sons, Inc.",
+        "count" : "18"
+      }, {
+        "item" : "Eleven Times Square",
+        "count" : "17"
+      }, {
+        "item" : "Wildlife Conservation Society",
+        "count" : "17"
+      } ],
+      "smallest" : "1000 Park Owners Corp. [Brown Harris]",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721493,
+    "name" : "Address",
+    "dataTypeName" : "text",
+    "description" : "Address of the location of the AED",
+    "fieldName" : "address",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154545210,
+    "cachedContents" : {
+      "non_null" : "7436",
+      "largest" : "Wolfe Pond",
+      "null" : "1",
+      "top" : [ {
+        "item" : "345 PARK AVENUE",
+        "count" : "47"
+      }, {
+        "item" : "11 WEST 53 STREET",
+        "count" : "47"
+      }, {
+        "item" : "1585 Broadway",
+        "count" : "43"
+      }, {
+        "item" : "441 East Fordham Road",
+        "count" : "42"
+      }, {
+        "item" : "1 New York Plaza",
+        "count" : "34"
+      }, {
+        "item" : "655 WEST 34 STREET",
+        "count" : "32"
+      }, {
+        "item" : "750 7th Avenue",
+        "count" : "27"
+      }, {
+        "item" : "55 East 52nd Street",
+        "count" : "26"
+      }, {
+        "item" : "1300 Morris Park Ave",
+        "count" : "22"
+      }, {
+        "item" : "280 Park Avenue",
+        "count" : "21"
+      }, {
+        "item" : "300 WEST 57 STREET",
+        "count" : "21"
+      }, {
+        "item" : "115 E 97th St.",
+        "count" : "20"
+      }, {
+        "item" : "522 Fifth Avenue",
+        "count" : "19"
+      }, {
+        "item" : "825 8th Avenue",
+        "count" : "19"
+      }, {
+        "item" : "1251 AVENUE OF THE AMERICAS",
+        "count" : "19"
+      }, {
+        "item" : "599 Lexington Avenue",
+        "count" : "18"
+      }, {
+        "item" : "77 WEST 66 STREET",
+        "count" : "17"
+      }, {
+        "item" : "1221 AVENUE OF THE AMERICAS",
+        "count" : "17"
+      }, {
+        "item" : "11 Times Square",
+        "count" : "17"
+      }, {
+        "item" : "1000 Fifth Avenue",
+        "count" : "17"
+      } ],
+      "smallest" : "100-00 Beach Channel Drive",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721494,
+    "name" : "Floor",
+    "dataTypeName" : "text",
+    "description" : "Floor of the location of the AED",
+    "fieldName" : "floor",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154545211,
+    "cachedContents" : {
+      "non_null" : "7374",
+      "largest" : "Wollman Rink",
+      "null" : "63",
+      "top" : [ {
+        "item" : "Main Entrance",
+        "count" : "747"
+      }, {
+        "item" : "-",
+        "count" : "465"
+      }, {
+        "item" : "main entrance",
+        "count" : "244"
+      }, {
+        "item" : "Director's Office",
+        "count" : "168"
+      }, {
+        "item" : "MAIN ENTRANCE",
+        "count" : "119"
+      }, {
+        "item" : "FL 01",
+        "count" : "104"
+      }, {
+        "item" : "Lobby",
+        "count" : "80"
+      }, {
+        "item" : "N/A",
+        "count" : "50"
+      }, {
+        "item" : "PSAL",
+        "count" : "45"
+      }, {
+        "item" : "Main Lobby",
+        "count" : "43"
+      }, {
+        "item" : "Main Entrance next to School Safety",
+        "count" : "35"
+      }, {
+        "item" : "FL 02",
+        "count" : "28"
+      }, {
+        "item" : "FL 03",
+        "count" : "25"
+      }, {
+        "item" : "coatcheck",
+        "count" : "24"
+      }, {
+        "item" : "FL 06",
+        "count" : "22"
+      }, {
+        "item" : "FL 10",
+        "count" : "22"
+      }, {
+        "item" : "Office",
+        "count" : "22"
+      }, {
+        "item" : "FL 07",
+        "count" : "21"
+      }, {
+        "item" : "FL 04",
+        "count" : "21"
+      }, {
+        "item" : "FL 08",
+        "count" : "20"
+      } ],
+      "smallest" : "-",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721495,
+    "name" : "Borough",
+    "dataTypeName" : "text",
+    "description" : "Borough ",
+    "fieldName" : "borough",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154545212,
+    "cachedContents" : {
+      "non_null" : "7437",
+      "largest" : "Staten Island",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Manhattan",
+        "count" : "3384"
+      }, {
+        "item" : "Brooklyn",
+        "count" : "1411"
+      }, {
+        "item" : "Queens",
+        "count" : "1222"
+      }, {
+        "item" : "Bronx",
+        "count" : "1039"
+      }, {
+        "item" : "Staten Island",
+        "count" : "373"
+      }, {
+        "item" : "New York",
+        "count" : "7"
+      }, {
+        "item" : "brooklyn",
+        "count" : "1"
+      } ],
+      "smallest" : "Bronx",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721496,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "state",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154545213,
+    "cachedContents" : {
+      "non_null" : "7437",
+      "largest" : "New York",
+      "null" : "0",
+      "top" : [ {
+        "item" : "New York",
+        "count" : "7437"
+      } ],
+      "smallest" : "New York",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721497,
+    "name" : "Zip",
+    "dataTypeName" : "text",
+    "description" : "Zip code of the AED",
+    "fieldName" : "zip",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154545208,
+    "cachedContents" : {
+      "non_null" : "7434",
+      "largest" : "54568",
+      "null" : "3",
+      "top" : [ {
+        "item" : "10019",
+        "count" : "301"
+      }, {
+        "item" : "10036",
+        "count" : "257"
+      }, {
+        "item" : "10022",
+        "count" : "210"
+      }, {
+        "item" : "10001",
+        "count" : "157"
+      }, {
+        "item" : "10023",
+        "count" : "153"
+      }, {
+        "item" : "10017",
+        "count" : "147"
+      }, {
+        "item" : "10007",
+        "count" : "121"
+      }, {
+        "item" : "11201",
+        "count" : "109"
+      }, {
+        "item" : "10016",
+        "count" : "98"
+      }, {
+        "item" : "10027",
+        "count" : "97"
+      }, {
+        "item" : "10029",
+        "count" : "91"
+      }, {
+        "item" : "11101",
+        "count" : "91"
+      }, {
+        "item" : "10458",
+        "count" : "91"
+      }, {
+        "item" : "10018",
+        "count" : "85"
+      }, {
+        "item" : "10301",
+        "count" : "85"
+      }, {
+        "item" : "10004",
+        "count" : "84"
+      }, {
+        "item" : "10457",
+        "count" : "80"
+      }, {
+        "item" : "10451",
+        "count" : "80"
+      }, {
+        "item" : "10021",
+        "count" : "72"
+      }, {
+        "item" : "11212",
+        "count" : "70"
+      } ],
+      "smallest" : "1",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 622721498,
+    "name" : "AED_NumPersonTrained",
+    "dataTypeName" : "number",
+    "description" : "Number of people trained to use AED",
+    "fieldName" : "aednumpersontrained",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154545214,
+    "cachedContents" : {
+      "non_null" : "7427",
+      "largest" : "315",
+      "null" : "10",
+      "top" : [ {
+        "item" : "1",
+        "count" : "577"
+      }, {
+        "item" : "8",
+        "count" : "473"
+      }, {
+        "item" : "10",
+        "count" : "446"
+      }, {
+        "item" : "0",
+        "count" : "436"
+      }, {
+        "item" : "12",
+        "count" : "411"
+      }, {
+        "item" : "2",
+        "count" : "397"
+      }, {
+        "item" : "6",
+        "count" : "352"
+      }, {
+        "item" : "11",
+        "count" : "336"
+      }, {
+        "item" : "5",
+        "count" : "334"
+      }, {
+        "item" : "9",
+        "count" : "313"
+      }, {
+        "item" : "7",
+        "count" : "304"
+      }, {
+        "item" : "3",
+        "count" : "276"
+      }, {
+        "item" : "4",
+        "count" : "249"
+      }, {
+        "item" : "13",
+        "count" : "232"
+      }, {
+        "item" : "14",
+        "count" : "200"
+      }, {
+        "item" : "15",
+        "count" : "141"
+      }, {
+        "item" : "16",
+        "count" : "127"
+      }, {
+        "item" : "20",
+        "count" : "109"
+      }, {
+        "item" : "24",
+        "count" : "96"
+      }, {
+        "item" : "22",
+        "count" : "90"
+      } ],
+      "smallest" : "0",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 622721499,
+    "name" : "AED_NumAeds",
+    "dataTypeName" : "number",
+    "description" : "Number of AEDs at coordinate location",
+    "fieldName" : "aednumaeds",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154545215,
+    "cachedContents" : {
+      "non_null" : "7436",
+      "largest" : "68",
+      "null" : "1",
+      "top" : [ {
+        "item" : "1",
+        "count" : "6741"
+      }, {
+        "item" : "2",
+        "count" : "242"
+      }, {
+        "item" : "3",
+        "count" : "105"
+      }, {
+        "item" : "4",
+        "count" : "64"
+      }, {
+        "item" : "5",
+        "count" : "60"
+      }, {
+        "item" : "6",
+        "count" : "31"
+      }, {
+        "item" : "7",
+        "count" : "28"
+      }, {
+        "item" : "8",
+        "count" : "21"
+      }, {
+        "item" : "9",
+        "count" : "19"
+      }, {
+        "item" : "17",
+        "count" : "18"
+      }, {
+        "item" : "0",
+        "count" : "18"
+      }, {
+        "item" : "10",
+        "count" : "12"
+      }, {
+        "item" : "11",
+        "count" : "8"
+      }, {
+        "item" : "16",
+        "count" : "6"
+      }, {
+        "item" : "18",
+        "count" : "4"
+      }, {
+        "item" : "31",
+        "count" : "4"
+      }, {
+        "item" : "22",
+        "count" : "4"
+      }, {
+        "item" : "12",
+        "count" : "4"
+      }, {
+        "item" : "14",
+        "count" : "4"
+      }, {
+        "item" : "24",
+        "count" : "4"
+      } ],
+      "smallest" : "0",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 622721500,
+    "name" : "Latitude",
+    "dataTypeName" : "number",
+    "description" : "Latitude of location of AED",
+    "fieldName" : "latitude",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154545216,
+    "cachedContents" : {
+      "non_null" : "7437",
+      "largest" : "40.90500372",
+      "null" : "0",
+      "top" : [ {
+        "item" : "40.75816441",
+        "count" : "47"
+      }, {
+        "item" : "40.76099511",
+        "count" : "47"
+      }, {
+        "item" : "40.76020869",
+        "count" : "43"
+      }, {
+        "item" : "40.86072674",
+        "count" : "42"
+      }, {
+        "item" : "40.70253319",
+        "count" : "36"
+      }, {
+        "item" : "40.76206701",
+        "count" : "34"
+      }, {
+        "item" : "40.75655629",
+        "count" : "32"
+      }, {
+        "item" : "40.75882057",
+        "count" : "28"
+      }, {
+        "item" : "40.76074642",
+        "count" : "27"
+      }, {
+        "item" : "40.75963708",
+        "count" : "25"
+      }, {
+        "item" : "40.85117554",
+        "count" : "22"
+      }, {
+        "item" : "40.76643902",
+        "count" : "21"
+      }, {
+        "item" : "40.75601562",
+        "count" : "21"
+      }, {
+        "item" : "40.78686455",
+        "count" : "20"
+      }, {
+        "item" : "40.75450705",
+        "count" : "19"
+      }, {
+        "item" : "40.75689078",
+        "count" : "19"
+      }, {
+        "item" : "40.75826818",
+        "count" : "18"
+      }, {
+        "item" : "40.77862632",
+        "count" : "17"
+      }, {
+        "item" : "40.71096789",
+        "count" : "17"
+      }, {
+        "item" : "40.76259829",
+        "count" : "17"
+      } ],
+      "smallest" : "40.50247169",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 622721501,
+    "name" : "Longitude",
+    "dataTypeName" : "number",
+    "description" : "Longitude of location of AED",
+    "fieldName" : "longitude",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154545217,
+    "cachedContents" : {
+      "non_null" : "7437",
+      "largest" : "-73.7085117",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-73.97720066",
+        "count" : "47"
+      }, {
+        "item" : "-73.97324549",
+        "count" : "47"
+      }, {
+        "item" : "-73.98533366",
+        "count" : "43"
+      }, {
+        "item" : "-73.88953366",
+        "count" : "42"
+      }, {
+        "item" : "-74.01256178",
+        "count" : "36"
+      }, {
+        "item" : "-73.98627542",
+        "count" : "34"
+      }, {
+        "item" : "-74.00380806",
+        "count" : "32"
+      }, {
+        "item" : "-73.97397799",
+        "count" : "28"
+      }, {
+        "item" : "-73.98352505",
+        "count" : "27"
+      }, {
+        "item" : "-73.98062674",
+        "count" : "25"
+      }, {
+        "item" : "-73.84482139",
+        "count" : "22"
+      }, {
+        "item" : "-73.97483093",
+        "count" : "21"
+      }, {
+        "item" : "-73.98332508",
+        "count" : "21"
+      }, {
+        "item" : "-73.95120209",
+        "count" : "20"
+      }, {
+        "item" : "-73.9900232",
+        "count" : "19"
+      }, {
+        "item" : "-73.98014457",
+        "count" : "19"
+      }, {
+        "item" : "-73.97105441",
+        "count" : "18"
+      }, {
+        "item" : "-73.96254586",
+        "count" : "17"
+      }, {
+        "item" : "-73.98069136",
+        "count" : "17"
+      }, {
+        "item" : "-73.97369465",
+        "count" : "17"
+      } ],
+      "smallest" : "-74.25313136",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 622721502,
+    "name" : "Community_District",
+    "dataTypeName" : "number",
+    "description" : "Community board of location of AED",
+    "fieldName" : "community_district",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154545204,
+    "cachedContents" : {
+      "non_null" : "7364",
+      "largest" : "595",
+      "null" : "73",
+      "top" : [ {
+        "item" : "105",
+        "count" : "1164"
+      }, {
+        "item" : "101",
+        "count" : "407"
+      }, {
+        "item" : "107",
+        "count" : "275"
+      }, {
+        "item" : "104",
+        "count" : "260"
+      }, {
+        "item" : "106",
+        "count" : "256"
+      }, {
+        "item" : "108",
+        "count" : "225"
+      }, {
+        "item" : "302",
+        "count" : "174"
+      }, {
+        "item" : "501",
+        "count" : "167"
+      }, {
+        "item" : "412",
+        "count" : "142"
+      }, {
+        "item" : "111",
+        "count" : "142"
+      }, {
+        "item" : "201",
+        "count" : "138"
+      }, {
+        "item" : "206",
+        "count" : "137"
+      }, {
+        "item" : "112",
+        "count" : "134"
+      }, {
+        "item" : "502",
+        "count" : "133"
+      }, {
+        "item" : "102",
+        "count" : "126"
+      }, {
+        "item" : "305",
+        "count" : "122"
+      }, {
+        "item" : "204",
+        "count" : "120"
+      }, {
+        "item" : "401",
+        "count" : "114"
+      }, {
+        "item" : "402",
+        "count" : "109"
+      }, {
+        "item" : "109",
+        "count" : "108"
+      } ],
+      "smallest" : "23",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 622721503,
+    "name" : "Council_District",
+    "dataTypeName" : "number",
+    "description" : "Council district of location of AED",
+    "fieldName" : "council_district",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154545205,
+    "cachedContents" : {
+      "non_null" : "7435",
+      "largest" : "318",
+      "null" : "2",
+      "top" : [ {
+        "item" : "4",
+        "count" : "1094"
+      }, {
+        "item" : "3",
+        "count" : "591"
+      }, {
+        "item" : "1",
+        "count" : "491"
+      }, {
+        "item" : "6",
+        "count" : "332"
+      }, {
+        "item" : "8",
+        "count" : "203"
+      }, {
+        "item" : "15",
+        "count" : "200"
+      }, {
+        "item" : "17",
+        "count" : "166"
+      }, {
+        "item" : "33",
+        "count" : "165"
+      }, {
+        "item" : "49",
+        "count" : "157"
+      }, {
+        "item" : "26",
+        "count" : "154"
+      }, {
+        "item" : "9",
+        "count" : "150"
+      }, {
+        "item" : "2",
+        "count" : "146"
+      }, {
+        "item" : "10",
+        "count" : "144"
+      }, {
+        "item" : "50",
+        "count" : "142"
+      }, {
+        "item" : "16",
+        "count" : "139"
+      }, {
+        "item" : "7",
+        "count" : "116"
+      }, {
+        "item" : "12",
+        "count" : "109"
+      }, {
+        "item" : "24",
+        "count" : "109"
+      }, {
+        "item" : "47",
+        "count" : "108"
+      }, {
+        "item" : "13",
+        "count" : "106"
+      } ],
+      "smallest" : "1",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 622721504,
+    "name" : "Census_Tract_2010",
+    "dataTypeName" : "number",
+    "description" : "Census tract of location of AED",
+    "fieldName" : "census_tract_2010",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154545207,
+    "cachedContents" : {
+      "non_null" : "7437",
+      "largest" : "650073492",
+      "null" : "0",
+      "top" : [ {
+        "item" : "12500",
+        "count" : "143"
+      }, {
+        "item" : "10400",
+        "count" : "125"
+      }, {
+        "item" : "10200",
+        "count" : "104"
+      }, {
+        "item" : "10000",
+        "count" : "104"
+      }, {
+        "item" : "1300",
+        "count" : "102"
+      }, {
+        "item" : "900",
+        "count" : "101"
+      }, {
+        "item" : "9200",
+        "count" : "92"
+      }, {
+        "item" : "11900",
+        "count" : "78"
+      }, {
+        "item" : "700",
+        "count" : "69"
+      }, {
+        "item" : "11300",
+        "count" : "69"
+      }, {
+        "item" : "9600",
+        "count" : "62"
+      }, {
+        "item" : "9900",
+        "count" : "60"
+      }, {
+        "item" : "13100",
+        "count" : "58"
+      }, {
+        "item" : "15300",
+        "count" : "55"
+      }, {
+        "item" : "3100",
+        "count" : "53"
+      }, {
+        "item" : "9400",
+        "count" : "53"
+      }, {
+        "item" : "8200",
+        "count" : "51"
+      }, {
+        "item" : "13700",
+        "count" : "47"
+      }, {
+        "item" : "15100",
+        "count" : "46"
+      }, {
+        "item" : "2100",
+        "count" : "42"
+      } ],
+      "smallest" : "-7600",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "noCommas" : "true"
+    }
+  }, {
+    "id" : 622721505,
+    "name" : "NTA_Code",
+    "dataTypeName" : "text",
+    "description" : "NTA_code of location of AED",
+    "fieldName" : "nta_code",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154545206,
+    "cachedContents" : {
+      "non_null" : "7433",
+      "largest" : "SI54",
+      "null" : "4",
+      "top" : [ {
+        "item" : "MN17",
+        "count" : "903"
+      }, {
+        "item" : "MN19",
+        "count" : "307"
+      }, {
+        "item" : "MN25",
+        "count" : "286"
+      }, {
+        "item" : "MN13",
+        "count" : "219"
+      }, {
+        "item" : "MN14",
+        "count" : "170"
+      }, {
+        "item" : "MN24",
+        "count" : "139"
+      }, {
+        "item" : "MN40",
+        "count" : "131"
+      }, {
+        "item" : "MN15",
+        "count" : "116"
+      }, {
+        "item" : "MN20",
+        "count" : "110"
+      }, {
+        "item" : "BK38",
+        "count" : "106"
+      }, {
+        "item" : "QN31",
+        "count" : "94"
+      }, {
+        "item" : "MN12",
+        "count" : "93"
+      }, {
+        "item" : "MN33",
+        "count" : "78"
+      }, {
+        "item" : "BX39",
+        "count" : "75"
+      }, {
+        "item" : "MN23",
+        "count" : "75"
+      }, {
+        "item" : "BX06",
+        "count" : "73"
+      }, {
+        "item" : "SI22",
+        "count" : "70"
+      }, {
+        "item" : "MN03",
+        "count" : "64"
+      }, {
+        "item" : "BK82",
+        "count" : "64"
+      }, {
+        "item" : "MN31",
+        "count" : "63"
+      } ],
+      "smallest" : "BK02",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721506,
+    "name" : "BBL",
+    "dataTypeName" : "text",
+    "description" : "Borough Building Lot Number AED",
+    "fieldName" : "bbl",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154740750,
+    "cachedContents" : {
+      "non_null" : "7417",
+      "largest" : "5078980001",
+      "null" : "20",
+      "top" : [ {
+        "item" : "1012690020",
+        "count" : "48"
+      }, {
+        "item" : "1013060001",
+        "count" : "47"
+      }, {
+        "item" : "1010197502",
+        "count" : "44"
+      }, {
+        "item" : "2032730001",
+        "count" : "42"
+      }, {
+        "item" : "1000047501",
+        "count" : "36"
+      }, {
+        "item" : "1010400029",
+        "count" : "35"
+      }, {
+        "item" : "1000580001",
+        "count" : "34"
+      }, {
+        "item" : "1006800001",
+        "count" : "32"
+      }, {
+        "item" : "1012880027",
+        "count" : "28"
+      }, {
+        "item" : "1010210026",
+        "count" : "27"
+      }, {
+        "item" : "1010027501",
+        "count" : "25"
+      }, {
+        "item" : "1011110001",
+        "count" : "24"
+      }, {
+        "item" : "2041170001",
+        "count" : "22"
+      }, {
+        "item" : "1012840033",
+        "count" : "21"
+      }, {
+        "item" : "1010477502",
+        "count" : "21"
+      }, {
+        "item" : "1016250007",
+        "count" : "20"
+      }, {
+        "item" : "1012597502",
+        "count" : "19"
+      }, {
+        "item" : "1010137501",
+        "count" : "19"
+      }, {
+        "item" : "1013070023",
+        "count" : "18"
+      }, {
+        "item" : "1010070029",
+        "count" : "18"
+      } ],
+      "smallest" : "1000020001",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721507,
+    "name" : "BIN",
+    "dataTypeName" : "text",
+    "description" : "Building Identification Number of AED",
+    "fieldName" : "bin",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 154740749,
+    "cachedContents" : {
+      "non_null" : "7420",
+      "largest" : "5175438",
+      "null" : "17",
+      "top" : [ {
+        "item" : "1036460",
+        "count" : "47"
+      }, {
+        "item" : "1081128",
+        "count" : "47"
+      }, {
+        "item" : "1076193",
+        "count" : "44"
+      }, {
+        "item" : "2102025",
+        "count" : "42"
+      }, {
+        "item" : "1000005",
+        "count" : "36"
+      }, {
+        "item" : "1076203",
+        "count" : "35"
+      }, {
+        "item" : "1067973",
+        "count" : "32"
+      }, {
+        "item" : "1083869",
+        "count" : "28"
+      }, {
+        "item" : "1024795",
+        "count" : "27"
+      }, {
+        "item" : "1000000",
+        "count" : "25"
+      }, {
+        "item" : "1022706",
+        "count" : "25"
+      }, {
+        "item" : "2000000",
+        "count" : "22"
+      }, {
+        "item" : "2097363",
+        "count" : "22"
+      }, {
+        "item" : "1035441",
+        "count" : "21"
+      }, {
+        "item" : "1025451",
+        "count" : "21"
+      }, {
+        "item" : "3000000",
+        "count" : "20"
+      }, {
+        "item" : "1089351",
+        "count" : "20"
+      }, {
+        "item" : "1034212",
+        "count" : "19"
+      }, {
+        "item" : "1087978",
+        "count" : "19"
+      }, {
+        "item" : "5000000",
+        "count" : "18"
+      } ],
+      "smallest" : "1000000",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721508,
+    "name" : "Location Point",
+    "dataTypeName" : "point",
+    "description" : "Lat/Long coordinate point for the AED Location",
+    "fieldName" : "location_point",
+    "position" : 17,
+    "renderTypeName" : "point",
+    "tableColumnId" : 154557580,
+    "cachedContents" : {
+      "non_null" : "7437",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -73.97324549, 40.75816441 ],
+          "type" : "Point"
+        },
+        "count" : "47"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.97720066, 40.76099511 ],
+          "type" : "Point"
+        },
+        "count" : "47"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.98533366, 40.76020869 ],
+          "type" : "Point"
+        },
+        "count" : "43"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.88953366, 40.86072674 ],
+          "type" : "Point"
+        },
+        "count" : "42"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.01256178, 40.70253319 ],
+          "type" : "Point"
+        },
+        "count" : "36"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.98627542, 40.76206701 ],
+          "type" : "Point"
+        },
+        "count" : "34"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.00380806, 40.75655629 ],
+          "type" : "Point"
+        },
+        "count" : "32"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.97397799, 40.75882057 ],
+          "type" : "Point"
+        },
+        "count" : "28"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.98352505, 40.76074642 ],
+          "type" : "Point"
+        },
+        "count" : "27"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.98062674, 40.75963708 ],
+          "type" : "Point"
+        },
+        "count" : "25"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.84482139, 40.85117554 ],
+          "type" : "Point"
+        },
+        "count" : "22"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.98332508, 40.76643902 ],
+          "type" : "Point"
+        },
+        "count" : "21"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.97483093, 40.75601562 ],
+          "type" : "Point"
+        },
+        "count" : "21"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.95120209, 40.78686455 ],
+          "type" : "Point"
+        },
+        "count" : "20"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.9900232, 40.75689078 ],
+          "type" : "Point"
+        },
+        "count" : "19"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.98014457, 40.75450705 ],
+          "type" : "Point"
+        },
+        "count" : "19"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.97105441, 40.75826818 ],
+          "type" : "Point"
+        },
+        "count" : "18"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.98213574, 40.75909387 ],
+          "type" : "Point"
+        },
+        "count" : "17"
+      }, {
+        "item" : {
+          "coordinates" : [ -74.01235777, 40.71096789 ],
+          "type" : "Point"
+        },
+        "count" : "17"
+      }, {
+        "item" : {
+          "coordinates" : [ -73.96254586, 40.77862632 ],
+          "type" : "Point"
+        },
+        "count" : "17"
+      } ],
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721513,
+    "name" : "Location Type",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "location_type",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 164008523,
+    "cachedContents" : {
+      "non_null" : "7436",
+      "largest" : "Zoos & Aquariums",
+      "null" : "1",
+      "top" : [ {
+        "item" : "Public Schools",
+        "count" : "2145"
+      }, {
+        "item" : "Businesses & Commercial Spaces",
+        "count" : "2088"
+      }, {
+        "item" : "School",
+        "count" : "1798"
+      }, {
+        "item" : "Senior Centers",
+        "count" : "301"
+      }, {
+        "item" : "Government Buildings & Services",
+        "count" : "234"
+      }, {
+        "item" : "Parks & Recreation",
+        "count" : "136"
+      }, {
+        "item" : "Colleges & Universities",
+        "count" : "130"
+      }, {
+        "item" : "Health Clubs & Gyms",
+        "count" : "116"
+      }, {
+        "item" : "Museums",
+        "count" : "114"
+      }, {
+        "item" : "Performance Venues",
+        "count" : "90"
+      }, {
+        "item" : "Health & Social Services",
+        "count" : "64"
+      }, {
+        "item" : "Ferries & Other Transportation",
+        "count" : "56"
+      }, {
+        "item" : "Houses of Worship",
+        "count" : "45"
+      }, {
+        "item" : "Zoos & Aquariums",
+        "count" : "28"
+      }, {
+        "item" : "Nursing Homes",
+        "count" : "26"
+      }, {
+        "item" : "Private Schools",
+        "count" : "18"
+      }, {
+        "item" : "Public School",
+        "count" : "16"
+      }, {
+        "item" : "Private School",
+        "count" : "14"
+      }, {
+        "item" : "Stadiums & Arenas",
+        "count" : "12"
+      }, {
+        "item" : "Child Care",
+        "count" : "4"
+      } ],
+      "smallest" : "Businesses & Commercial Spaces",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : { }
+  }, {
+    "id" : 622721514,
+    "name" : "Last Updated",
+    "dataTypeName" : "calendar_date",
+    "description" : "",
+    "fieldName" : "last_updated",
+    "position" : 19,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 164008524,
+    "cachedContents" : {
+      "non_null" : "1618",
+      "largest" : "2026-06-04T00:00:00.000",
+      "null" : "5819",
+      "top" : [ {
+        "item" : "2025-03-10T00:00:00.000",
+        "count" : "514"
+      }, {
+        "item" : "2026-06-04T00:00:00.000",
+        "count" : "125"
+      }, {
+        "item" : "2026-03-13T00:00:00.000",
+        "count" : "63"
+      }, {
+        "item" : "2025-03-27T00:00:00.000",
+        "count" : "47"
+      }, {
+        "item" : "2024-06-20T00:00:00.000",
+        "count" : "41"
+      }, {
+        "item" : "2025-04-30T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2024-09-06T00:00:00.000",
+        "count" : "26"
+      }, {
+        "item" : "2024-11-01T00:00:00.000",
+        "count" : "26"
+      }, {
+        "item" : "2024-08-16T00:00:00.000",
+        "count" : "23"
+      }, {
+        "item" : "2025-02-19T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2024-12-16T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2025-11-20T00:00:00.000",
+        "count" : "20"
+      }, {
+        "item" : "2024-07-22T00:00:00.000",
+        "count" : "20"
+      }, {
+        "item" : "2025-12-23T00:00:00.000",
+        "count" : "20"
+      }, {
+        "item" : "2026-05-12T00:00:00.000",
+        "count" : "19"
+      }, {
+        "item" : "2025-09-16T00:00:00.000",
+        "count" : "16"
+      }, {
+        "item" : "2025-12-02T00:00:00.000",
+        "count" : "16"
+      }, {
+        "item" : "2026-05-13T00:00:00.000",
+        "count" : "15"
+      }, {
+        "item" : "2024-09-05T00:00:00.000",
+        "count" : "14"
+      }, {
+        "item" : "2025-11-10T00:00:00.000",
+        "count" : "14"
+      } ],
+      "smallest" : "2015-03-10T00:00:00.000",
+      "count" : "7437",
+      "cardinality" : "7437"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 622721511,
+    "name" : "Community Districts",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Community Districts' (f5dn-yrer) the point in column 'location_point' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_f5dn_yrer",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154557581,
+    "computationStrategy" : {
+      "source_columns" : [ "location_point" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_f5dn-yrer",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 622721512,
+    "name" : "Borough Boundaries",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Borough Boundaries' (yeji-bk3q) the point in column 'location_point' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_yeji_bk3q",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154557582,
+    "computationStrategy" : {
+      "source_columns" : [ "location_point" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_yeji-bk3q",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 622721509,
+    "name" : "Police Precincts",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'Police Precincts' (sbqj-enih) the point in column 'location_point' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_sbqj_enih",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154557583,
+    "computationStrategy" : {
+      "source_columns" : [ "location_point" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_sbqj-enih",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 622721510,
+    "name" : "City Council Districts",
+    "dataTypeName" : "number",
+    "description" : "This column was automatically created in order to record in what polygon from the dataset 'City Council Districts' (92fq-4b7q) the point in column 'location_point' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+    "fieldName" : ":@computed_region_92fq_4b7q",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154557584,
+    "computationStrategy" : {
+      "source_columns" : [ "location_point" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_92fq-4b7q",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "attachments" : [ {
+      "filename" : "Data-Dictionary-NYC_AED-Nov2025.xlsx",
+      "assetId" : "32ece33d-56f8-4425-beca-903263f0491f",
+      "name" : "Data-Dictionary-NYC_AED-Nov2025.xlsx"
+    } ],
+    "custom_fields" : {
+      "Update" : {
+        "Automation" : "No",
+        "Date Made Public" : "9/5/2024",
+        "Update Frequency" : "Every 2 years",
+        "Data Change Frequency" : "As Needed"
+      },
+      "Dataset Information" : {
+        "Agency" : "Department of Health and Mental Hygiene (DOHMH)"
+      }
+    },
+    "rowLabel" : "AED location\t\t\t",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "defibrillator", "emergency response", "aed" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

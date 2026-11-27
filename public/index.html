@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b0709" />
+    <title>Second Beat — Hands-Only CPR at 110 BPM</title>
+    <meta
+      name="description"
+      content="When their heart stops, yours keeps the time. A 110-beat Hands-Only CPR coach and the official map of registered AEDs across New York City."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#app">Skip to app</a>
+    <div id="pulse-root" aria-hidden="true"><canvas id="pulse-canvas"></canvas></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#practice" data-nav="practice">
+        <strong>Second Beat</strong>
+        <span>110 a minute</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button type="button" data-nav="practice">The beat</button>
+        <button type="button" data-nav="scenes">Scenes</button>
+        <button type="button" data-nav="map">Find an AED</button>
+        <button type="button" data-nav="about">About</button>
+        <button type="button" class="mute" id="mute-btn" aria-pressed="false" aria-label="Mute sound">
+          Sound on
+        </button>
+      </nav>
+    </header>
+
+    <main id="app">
+      <section id="view-practice" class="view is-on" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">Hands-only CPR · New York City</p>
+            <h1 id="hero-title">When their heart stops, <em>yours keeps the time.</em></h1>
+            <p class="lede">
+              If a teen or adult collapses and does not respond, call 911, then push hard and fast in the
+              center of the chest. The American Heart Association’s public rate is 100 to 120 compressions a
+              minute. This coach holds the middle:
+              <strong>110 beats a minute</strong>.
+            </p>
+            <p class="tiny">
+              This is timing practice, not a certification and not a measure of depth or recoil. In a real
+              emergency, call 911 first. Follow the dispatcher.
+            </p>
+            <div class="cta-row">
+              <button type="button" class="btn" data-nav="scenes">Practice a scene</button>
+              <button type="button" class="btn-ghost" data-nav="map">Find a registered AED</button>
+            </div>
+          </div>
+          <div class="stage" id="home-stage">
+            <button type="button" class="chest-btn" id="home-chest" aria-describedby="home-status">
+              <span class="push">Push</span>
+              <span class="hint">Click, tap, or press space</span>
+            </button>
+            <div class="readout">
+              <div class="bpm-num" id="home-bpm">110<small>BPM</small></div>
+              <p class="status" id="home-status" data-tone="none" aria-live="polite">
+                Tap the circle. Match the beat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-scenes" class="view" aria-labelledby="scenes-title">
+        <p class="kicker">Practice scenes</p>
+        <h2 id="scenes-title">Four places a bystander might stand.</h2>
+        <p class="lede">
+          Each scene is a rehearsal, not a real incident. Pins use official inventory coordinates or the
+          Census centroid for ZIP 11373 — never a private home address.
+        </p>
+        <div class="scene-grid" id="scene-grid"></div>
+      </section>
+
+      <section id="view-coach" class="view view-coach" aria-labelledby="coach-title">
+        <p class="kicker" id="coach-kicker">Practice scene</p>
+        <h2 id="coach-title" class="step-title">The scene</h2>
+        <p class="emergency" id="coach-emergency">If this is happening right now, call 911 first.</p>
+        <div class="progress" id="coach-progress" aria-hidden="true"></div>
+        <div class="coach-shell">
+          <div class="panel">
+            <p class="detail" id="coach-action"></p>
+            <p class="tiny" id="coach-extra"></p>
+            <div class="cta-row" id="coach-actions"></div>
+            <div class="stage hidden" id="coach-practice">
+              <button type="button" class="chest-btn" id="coach-chest">
+                <span class="push">Push</span>
+                <span class="hint">Stay in the center. Let the chest come back up.</span>
+              </button>
+              <div class="readout">
+                <div class="bpm-num" id="coach-bpm">110<small>BPM</small></div>
+                <p class="status" id="coach-status" data-tone="none" aria-live="polite">Start pushing</p>
+              </div>
+            </div>
+            <div class="cta-row">
+              <button type="button" class="btn" id="coach-next" disabled>Next</button>
+              <button type="button" class="btn-ghost" data-nav="scenes">Leave scene</button>
+            </div>
+          </div>
+          <div class="panel hidden" id="aed-panel">
+            <h3>A typical AED</h3>
+            <p class="tiny">
+              Brands differ, but they all tell you what to do once they are on. This board is generic on
+              purpose — not a copy of any manufacturer’s device.
+            </p>
+            <div class="aed-board" id="aed-board">
+              <svg viewBox="0 0 200 250" role="img" aria-label="Chest diagram for pad placement">
+                <ellipse cx="100" cy="128" rx="62" ry="86" fill="#2a151b" stroke="rgba(246,239,232,0.25)" />
+                <path d="M100 42 C118 58, 128 70, 128 90 C128 70, 148 58, 164 62" fill="none" stroke="rgba(246,239,232,0.2)" stroke-width="3" />
+                <circle class="pad-zone" id="pad-right" cx="68" cy="74" r="26" data-pad="right"></circle>
+                <circle class="pad-zone" id="pad-left" cx="136" cy="154" r="26" data-pad="left"></circle>
+                <text class="pad-label" x="68" y="128" text-anchor="middle">Upper right</text>
+                <text class="pad-label" x="136" y="204" text-anchor="middle">Lower left</text>
+              </svg>
+            </div>
+            <p class="tiny" id="aed-note"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-map" class="view view-map" aria-labelledby="map-title">
+        <p class="kicker">Official city inventory</p>
+        <h2 id="map-title">Find a registered AED.</h2>
+        <p class="lede">
+          The New York City Health Department publishes this registry under Local Law 91 of 2023. It is
+          not a live “cabinet working right now” feed. Confirm the marked case on site. Many MTA
+          stations are not listed.
+        </p>
+        <form class="search-bar" id="map-form">
+          <input
+            id="map-query"
+            type="search"
+            name="q"
+            placeholder="Try 11373, Elmhurst, or a school name"
+            autocomplete="off"
+            aria-label="Search by ZIP, neighborhood, or place name"
+          />
+          <button class="btn" type="submit">Search</button>
+          <button class="btn-ghost" type="button" id="use-location">Use my location</button>
+        </form>
+        <div class="chips" id="map-chips"></div>
+        <p class="tiny" id="map-origin-label"></p>
+        <div class="map-layout">
+          <div class="map-frame">
+            <canvas id="map-canvas" role="img" aria-label="Map of registered AED sites in New York City"></canvas>
+          </div>
+          <div>
+            <ul class="site-list" id="site-list"></ul>
+            <div class="panel" id="site-detail" hidden></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-about" class="view view-about" aria-labelledby="about-title">
+        <p class="kicker">Why this exists</p>
+        <h2 id="about-title">Most people never get a chance to practice the beat.</h2>
+        <div class="facts">
+          <p class="fact"><b>~350,000</b><span>U.S. out-of-hospital cardiac arrests each year (American Heart Association).</span></p>
+          <p class="fact"><b>~90%</b><span>do not survive. Immediate CPR can double or triple the chance of survival (AHA).</span></p>
+          <p class="fact"><b>~4 in 10</b><span>receive bystander CPR before EMS arrives. About 10% have a bystander apply an AED (AHA).</span></p>
+          <p class="fact"><b>100–120</b><span>adult chest compressions a minute, at least two inches deep, with full recoil (AHA public guidance).</span></p>
+        </div>
+        <p class="detail">
+          Hands-Only CPR is for a teen or adult who suddenly collapses. It has two public steps: call
+          911 (or send someone), then push hard and fast in the center of the chest. Compressions and
+          breaths matter for everyone, and they are especially important for infants and children, and
+          for drowning or overdose. If you can take a course, take one.
+        </p>
+        <p class="detail">
+          Second Beat is a solo student project for GenHacks 2026. It runs entirely in your browser. It
+          is not medical advice, not a live emergency dispatch tool, and not a substitute for
+          instructor-led certification. New York’s Good Samaritan and Public Access Defibrillation
+          statutes are linked below; this is not legal advice.
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="https://cpr.heart.org/en/resources/what-is-cpr" rel="noopener noreferrer" target="_blank">AHA: What is CPR</a>
+          <a class="btn-ghost" href="https://data.cityofnewyork.us/Health/New-York-City-Automated-External-Defibrillator-AED/2er2-jqsx" rel="noopener noreferrer" target="_blank">NYC AED inventory</a>
+          <a class="btn-ghost" href="https://www.nysenate.gov/legislation/laws/PBH/3000-A" rel="noopener noreferrer" target="_blank">NYS PHL § 3000-a</a>
+        </div>
+        <p class="tiny" id="about-meta"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Second Beat · GenHacks 2026 · Practice and public education only. Call 911 in a real emergency.
+        AED locations remain the work of the City of New York. Guidance is cited from the American Heart
+        Association’s public CPR materials.
+      </p>
+    </footer>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "title": "New York City Automated External Defibrillator (AED) Inventory",
+  "publisher": "NYC Department of Health and Mental Hygiene (DOHMH)",
+  "maintainedBy": "NYC REMSCO, supplemented by the NYC Department of Education",
+  "legal": "Published under New York City Local Law 91 of 2023. The registry is maintained under New York State Public Health Law § 3000-b (Public Access Defibrillation).",
+  "datasetId": "2er2-jqsx",
+  "url": "https://data.cityofnewyork.us/Health/New-York-City-Automated-External-Defibrillator-AED/2er2-jqsx",
+  "retrieved": "2026-11-27",
+  "rowsUpdated": "2026-07-15",
+  "rawRows": 7437,
+  "cabinets": 7436,
+  "dropped": 1,
+  "sites": 4002,
+  "cabinetTotal": 11180,
+  "typeCounts": {
+    "Gym": 103,
+    "School": 1907,
+    "College": 62,
+    "Senior center": 299,
+    "Business": 1144,
+    "Parks & recreation": 126,
+    "House of worship": 26,
+    "Government": 127,
+    "Transit": 42,
+    "Health & social services": 57,
+    "Museum": 25,
+    "Nursing home": 9,
+    "Zoo or aquarium": 6,
+    "Stadium": 12,
+    "Child care": 4,
+    "Performance venue": 52,
+    "Other": 1
+  },
+  "boroughCounts": {
+    "Bronx": 561,
+    "Brooklyn": 799,
+    "Manhattan": 1757,
+    "Queens": 681,
+    "Staten Island": 204
+  },
+  "boroughSource": {
+    "title": "Borough Boundaries",
+    "datasetId": "gthc-hcne",
+    "url": "https://data.cityofnewyork.us/City-Government/Borough-Boundaries/gthc-hcne"
+  },
+  "zipSource": {
+    "title": "U.S. Census Bureau 2020 Gazetteer Files — ZCTA national",
+    "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_zcta_national.zip"
+  },
+  "disclaimer": "This is a registry extract, not a live cabinet-status feed. Some public AEDs — including many in MTA stations — may be missing. Confirm on-site signage. Second Beat is practice and public education, not a CPR certification and not medical advice. In a real emergency, call 911 first."
+}
